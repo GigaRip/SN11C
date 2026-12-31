@@ -6,5 +6,7 @@
 	<true/>
 	<key>SUFeedURL</key>
 	<string>https://downloads.sn11c.com/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>7oZIC+Un8iNE3B3P9hbQfqZHYnRmyIuVBVz77anzxVw=</string>
 </dict>
 </plist>

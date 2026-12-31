@@ -46,9 +46,9 @@ struct SN11CApp: App {
     @State private var model = CalculatorModel()
 
     /// Drives in-app updates via Sparkle. Held for the app's lifetime so the updater keeps
-    /// running. It stays off until SN-11C has its own update key in Info.plist.
+    /// running; `startingUpdater: true` begins checking for updates at launch.
     private let updaterController = SPUStandardUpdaterController(
-        startingUpdater: false,
+        startingUpdater: true,
         updaterDelegate: nil,
         userDriverDelegate: nil
     )

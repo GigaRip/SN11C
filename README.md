@@ -100,8 +100,8 @@ What is left out or unchecked:
 | `SN11CTests` | `CalculatorTests`, whose expected displays were each checked against the firmware; `OwnersHandbookTests`, the handbook's worked examples in book order; `FirmwareTests`, which replays the firmware recordings in `Fixtures`; and `AppTests`, for the table of keys, the Mac keyboard shortcuts, the key click and what is kept between launches. |
 | `Tools` | Scripts that render the app icon and these screenshots. |
 | `build-release.sh` | Builds a signed copy for testing on another Mac without publishing. |
-| `SN11C/CheckForUpdatesView.swift` | The Check for Updates menu item, backed by Sparkle. It stays off until SN-11C has its own update key. |
-| `release.sh` | Builds, signs, notarizes and publishes a release. It needs a download host, which is not set up yet. |
+| `SN11C/CheckForUpdatesView.swift` | The Check for Updates menu item, backed by Sparkle. |
+| `release.sh` | Builds, signs, notarizes and publishes a release. |
 | `packaging/` | The disk image background, volume icon renderer and release-notes stylesheet. |
 | `ReleaseNotes/` | One file of release notes per version. |
 
