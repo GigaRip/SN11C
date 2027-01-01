@@ -55,7 +55,7 @@ let title = NSAttributedString(string: "SN-11C", attributes: [
 	.kern: -1.2,
 ])
 title.draw(at: NSPoint(x: 52, y: 322))
-let tagline = NSAttributedString(string: "Programmable scientific\ncalculator for macOS.", attributes: [
+let tagline = NSAttributedString(string: "Programmable scientific\ncalculator.", attributes: [
 	.font: NSFont.systemFont(ofSize: 30, weight: .regular),
 	.foregroundColor: muted,
 ])
